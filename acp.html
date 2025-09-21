@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+
+<html>
+
+<body>
+
+    <p>Enter YOUR AGE and click OK for a voting program:</p>
+
+    <input id="id1" type="number" min="16" max="100" required>
+
+    <button onclick="myFunction()">OK</button>
+
+    <p>kindly enter your age in the given space above :)</p>
+
+    <p id="result"></p>
+    <script>
+
+        function myFunction() {
+
+            var inpObj = document.getElementById("id1");
+
+            if (!inpObj.checkValidity()) {
+
+                document.getElementById("result").innerHTML = inpObj.validationMessage;
+
+            } else {
+
+                document.getElementById("result").innerHTML = " AGE VERIFIED | AGE APPLICABLE";
+
+            }
+
+        }
+
+    </script>
+
+</body>
+
+</html>
